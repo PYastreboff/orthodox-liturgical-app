@@ -1,41 +1,41 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-07T21:52:36.742Z",
+  "updated": "2026-12-08T07:41:39.618Z",
   "streams": [
     {
       "channelId": "stMarysOca",
       "youtubeChannelId": "UCZETfaMpsHKv8PAceNhfNoA",
       "videoId": "CokqGMbHhJQ",
       "status": "upcoming",
-      "seenAt": "2026-12-07T21:52:36.742Z"
+      "seenAt": "2026-12-08T07:41:39.618Z"
     },
     {
       "channelId": "stElisabethLive",
       "youtubeChannelId": "UChLvuym-rwjcu2QD-4DNTvw",
-      "videoId": "81omHC_WSBw",
+      "videoId": "GU-QMSfgxLY",
       "status": "upcoming",
-      "seenAt": "2026-12-07T21:52:36.742Z"
+      "seenAt": "2026-12-08T07:41:39.618Z"
     },
     {
       "channelId": "stSpyridon",
       "youtubeChannelId": "UChjL3efVHBTogdMjCe_d4-g",
       "videoId": "68RQf8A3kt8",
       "status": "upcoming",
-      "seenAt": "2026-12-07T21:52:36.742Z"
+      "seenAt": "2026-12-08T07:41:39.618Z"
     },
     {
       "channelId": "holyTrinityCharlotte",
       "youtubeChannelId": "UC_tj74p8QV0nyjx8TjRKlLw",
       "videoId": "ONoaawaO0Qw",
       "status": "upcoming",
-      "seenAt": "2026-12-07T21:52:36.742Z"
+      "seenAt": "2026-12-08T07:41:39.618Z"
     },
     {
       "channelId": "VladimirIconOfTheMotherOfGod",
       "youtubeChannelId": "UCRl5zHG5bq9Y4gXI-MsuGEw",
       "videoId": "46kq8Nnwvw4",
       "status": "upcoming",
-      "seenAt": "2026-12-07T21:52:36.742Z"
+      "seenAt": "2026-12-08T07:41:39.618Z"
     }
   ]
 }
