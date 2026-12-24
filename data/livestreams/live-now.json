@@ -1,55 +1,55 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-24T02:37:42.165Z",
+  "updated": "2026-12-24T17:43:51.357Z",
   "streams": [
     {
       "channelId": "stMarysOca",
       "youtubeChannelId": "UCZETfaMpsHKv8PAceNhfNoA",
-      "videoId": "GTb60Qc9X58",
+      "videoId": "kwwlK_F0BPw",
       "status": "upcoming",
-      "seenAt": "2026-12-24T02:37:42.165Z"
-    },
-    {
-      "channelId": "stElisabethLive",
-      "youtubeChannelId": "UChLvuym-rwjcu2QD-4DNTvw",
-      "videoId": "dN-74ZDkKzs",
-      "status": "upcoming",
-      "seenAt": "2026-12-24T02:37:42.165Z"
+      "seenAt": "2026-12-24T17:43:51.357Z"
     },
     {
       "channelId": "sretensky",
       "youtubeChannelId": "UChehtwB_W8DzPIna__igDxQ",
       "videoId": "SEPb-pKmdVM",
       "status": "upcoming",
-      "seenAt": "2026-12-24T02:37:42.165Z"
+      "seenAt": "2026-12-24T17:43:51.357Z"
     },
     {
       "channelId": "stSpyridon",
       "youtubeChannelId": "UChjL3efVHBTogdMjCe_d4-g",
       "videoId": "S9PUNcWHeAo",
       "status": "upcoming",
-      "seenAt": "2026-12-24T02:37:42.165Z"
+      "seenAt": "2026-12-24T17:43:51.357Z"
     },
     {
       "channelId": "saintSophiaDc",
       "youtubeChannelId": "UCRJ3Ar4LnRGuTJHVhBxSqOA",
-      "videoId": "gmpGuo13Sss",
+      "videoId": "H2LTQT4OtF0",
       "status": "upcoming",
-      "seenAt": "2026-12-24T02:37:42.165Z"
+      "seenAt": "2026-12-24T17:43:51.357Z"
     },
     {
       "channelId": "holyTrinityCharlotte",
       "youtubeChannelId": "UC_tj74p8QV0nyjx8TjRKlLw",
       "videoId": "ONoaawaO0Qw",
       "status": "upcoming",
-      "seenAt": "2026-12-24T02:37:42.165Z"
+      "seenAt": "2026-12-24T17:43:51.357Z"
+    },
+    {
+      "channelId": "holyCrossMonastery",
+      "youtubeChannelId": "UCQ-sqeQbmgzrL0t8uFJm4Ew",
+      "videoId": "b5vOnHpQpcs",
+      "status": "upcoming",
+      "seenAt": "2026-12-24T17:43:51.357Z"
     },
     {
       "channelId": "VladimirIconOfTheMotherOfGod",
       "youtubeChannelId": "UCRl5zHG5bq9Y4gXI-MsuGEw",
       "videoId": "IhCdd70Ca_8",
       "status": "upcoming",
-      "seenAt": "2026-12-24T02:37:42.165Z"
+      "seenAt": "2026-12-24T17:43:51.357Z"
     }
   ]
 }
