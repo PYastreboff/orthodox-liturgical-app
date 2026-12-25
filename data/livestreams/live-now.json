@@ -1,62 +1,55 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-25T10:29:39.599Z",
+  "updated": "2026-12-25T17:44:33.938Z",
   "streams": [
     {
       "channelId": "stMarysOca",
       "youtubeChannelId": "UCZETfaMpsHKv8PAceNhfNoA",
-      "videoId": "YV2tn0iTt80",
+      "videoId": "PFHoYmsNk6k",
       "status": "upcoming",
-      "seenAt": "2026-12-25T10:29:39.599Z"
-    },
-    {
-      "channelId": "stElisabethLive",
-      "youtubeChannelId": "UChLvuym-rwjcu2QD-4DNTvw",
-      "videoId": "6uimSQEPyj0",
-      "status": "upcoming",
-      "seenAt": "2026-12-25T10:29:39.599Z"
+      "seenAt": "2026-12-25T17:44:33.938Z"
     },
     {
       "channelId": "sretensky",
       "youtubeChannelId": "UChehtwB_W8DzPIna__igDxQ",
       "videoId": "SEPb-pKmdVM",
       "status": "upcoming",
-      "seenAt": "2026-12-25T10:29:39.599Z"
+      "seenAt": "2026-12-25T17:44:33.938Z"
     },
     {
       "channelId": "stSpyridon",
       "youtubeChannelId": "UChjL3efVHBTogdMjCe_d4-g",
-      "videoId": "mfOGRaNxE2o",
+      "videoId": "DoFgo-K7-bA",
       "status": "upcoming",
-      "seenAt": "2026-12-25T10:29:39.599Z"
+      "seenAt": "2026-12-25T17:44:33.938Z"
     },
     {
       "channelId": "saintSophiaDc",
       "youtubeChannelId": "UCRJ3Ar4LnRGuTJHVhBxSqOA",
-      "videoId": "zS3YeP16xm4",
+      "videoId": "AvPFF81y0Y4",
       "status": "upcoming",
-      "seenAt": "2026-12-25T10:29:39.599Z"
+      "seenAt": "2026-12-25T17:44:33.938Z"
     },
     {
       "channelId": "holyTrinityCharlotte",
       "youtubeChannelId": "UC_tj74p8QV0nyjx8TjRKlLw",
       "videoId": "ONoaawaO0Qw",
       "status": "upcoming",
-      "seenAt": "2026-12-25T10:29:39.599Z"
+      "seenAt": "2026-12-25T17:44:33.938Z"
     },
     {
       "channelId": "holyCrossMonastery",
       "youtubeChannelId": "UCQ-sqeQbmgzrL0t8uFJm4Ew",
       "videoId": "b5vOnHpQpcs",
       "status": "upcoming",
-      "seenAt": "2026-12-25T10:29:39.599Z"
+      "seenAt": "2026-12-25T17:44:33.938Z"
     },
     {
       "channelId": "VladimirIconOfTheMotherOfGod",
       "youtubeChannelId": "UCRl5zHG5bq9Y4gXI-MsuGEw",
       "videoId": "IhCdd70Ca_8",
       "status": "upcoming",
-      "seenAt": "2026-12-25T10:29:39.599Z"
+      "seenAt": "2026-12-25T17:44:33.938Z"
     }
   ]
 }
