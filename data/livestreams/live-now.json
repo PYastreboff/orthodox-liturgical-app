@@ -1,62 +1,41 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-25T22:53:32.026Z",
+  "updated": "2026-12-26T09:57:05.971Z",
   "streams": [
     {
       "channelId": "stMarysOca",
       "youtubeChannelId": "UCZETfaMpsHKv8PAceNhfNoA",
       "videoId": "PFHoYmsNk6k",
       "status": "upcoming",
-      "seenAt": "2026-12-25T22:53:32.026Z"
-    },
-    {
-      "channelId": "stElisabethLive",
-      "youtubeChannelId": "UChLvuym-rwjcu2QD-4DNTvw",
-      "videoId": "CBTW2f1eGXg",
-      "status": "upcoming",
-      "seenAt": "2026-12-25T22:53:32.026Z"
+      "seenAt": "2026-12-26T09:57:05.971Z"
     },
     {
       "channelId": "sretensky",
       "youtubeChannelId": "UChehtwB_W8DzPIna__igDxQ",
       "videoId": "SEPb-pKmdVM",
       "status": "upcoming",
-      "seenAt": "2026-12-25T22:53:32.026Z"
+      "seenAt": "2026-12-26T09:57:05.971Z"
     },
     {
       "channelId": "stSpyridon",
       "youtubeChannelId": "UChjL3efVHBTogdMjCe_d4-g",
       "videoId": "DoFgo-K7-bA",
       "status": "upcoming",
-      "seenAt": "2026-12-25T22:53:32.026Z"
+      "seenAt": "2026-12-26T09:57:05.971Z"
     },
     {
       "channelId": "saintSophiaDc",
       "youtubeChannelId": "UCRJ3Ar4LnRGuTJHVhBxSqOA",
       "videoId": "AvPFF81y0Y4",
       "status": "upcoming",
-      "seenAt": "2026-12-25T22:53:32.026Z"
+      "seenAt": "2026-12-26T09:57:05.971Z"
     },
     {
       "channelId": "holyTrinityCharlotte",
       "youtubeChannelId": "UC_tj74p8QV0nyjx8TjRKlLw",
       "videoId": "ONoaawaO0Qw",
       "status": "upcoming",
-      "seenAt": "2026-12-25T22:53:32.026Z"
-    },
-    {
-      "channelId": "holyCrossMonastery",
-      "youtubeChannelId": "UCQ-sqeQbmgzrL0t8uFJm4Ew",
-      "videoId": "b5vOnHpQpcs",
-      "status": "upcoming",
-      "seenAt": "2026-12-25T22:53:32.026Z"
-    },
-    {
-      "channelId": "VladimirIconOfTheMotherOfGod",
-      "youtubeChannelId": "UCRl5zHG5bq9Y4gXI-MsuGEw",
-      "videoId": "IhCdd70Ca_8",
-      "status": "upcoming",
-      "seenAt": "2026-12-25T22:53:32.026Z"
+      "seenAt": "2026-12-26T09:57:05.971Z"
     }
   ]
 }
