@@ -1,41 +1,41 @@
 {
   "schemaVersion": 1,
-  "updated": "2027-01-01T23:36:17.325Z",
+  "updated": "2027-01-02T06:10:47.313Z",
   "streams": [
     {
       "channelId": "stMarysOca",
       "youtubeChannelId": "UCZETfaMpsHKv8PAceNhfNoA",
       "videoId": "UN0M--4TUdk",
       "status": "upcoming",
-      "seenAt": "2027-01-01T23:36:17.325Z"
+      "seenAt": "2027-01-02T06:10:47.313Z"
     },
     {
       "channelId": "stElisabethLive",
       "youtubeChannelId": "UChLvuym-rwjcu2QD-4DNTvw",
       "videoId": "ESiOQwA6HEk",
       "status": "upcoming",
-      "seenAt": "2027-01-01T23:36:17.325Z"
-    },
-    {
-      "channelId": "sretensky",
-      "youtubeChannelId": "UChehtwB_W8DzPIna__igDxQ",
-      "videoId": "_0QuJ_kDyTo",
-      "status": "upcoming",
-      "seenAt": "2027-01-01T23:36:17.325Z"
+      "seenAt": "2027-01-02T06:10:47.313Z"
     },
     {
       "channelId": "stSpyridon",
       "youtubeChannelId": "UChjL3efVHBTogdMjCe_d4-g",
       "videoId": "t_r9tBYY35I",
       "status": "upcoming",
-      "seenAt": "2027-01-01T23:36:17.325Z"
+      "seenAt": "2027-01-02T06:10:47.313Z"
     },
     {
       "channelId": "holyTrinityCharlotte",
       "youtubeChannelId": "UC_tj74p8QV0nyjx8TjRKlLw",
       "videoId": "ONoaawaO0Qw",
       "status": "upcoming",
-      "seenAt": "2027-01-01T23:36:17.325Z"
+      "seenAt": "2027-01-02T06:10:47.313Z"
+    },
+    {
+      "channelId": "holyCrossMonastery",
+      "youtubeChannelId": "UCQ-sqeQbmgzrL0t8uFJm4Ew",
+      "videoId": "b5vOnHpQpcs",
+      "status": "upcoming",
+      "seenAt": "2027-01-02T06:10:47.313Z"
     }
   ]
 }
